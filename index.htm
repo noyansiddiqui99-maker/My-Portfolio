@@ -368,6 +368,7 @@
   .project-card li::before{ content:"·"; position:absolute; left:0; color:var(--accent); font-weight:700; }
   .chip-row{ display:flex; flex-wrap:wrap; gap:6px; position:relative; z-index:1; }
   .chip{ font-family:var(--font-mono); font-size:11px; color:var(--muted); border:1px solid var(--line); padding:4px 9px; border-radius:3px; }
+  .proj-sub{ font-family:var(--font-mono); font-size:11.5px; color:var(--muted-2); margin-bottom:10px; position:relative; z-index:1; }
 
   /* ============================================================
      EDUCATION
@@ -454,8 +455,8 @@
   </div>
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span><b>PYTHON</b> <span class="dotsep">•</span> SQL <span class="dotsep">•</span> MACHINE LEARNING <span class="dotsep">•</span> JAVASCRIPT <span class="dotsep">•</span> OOP <span class="dotsep">•</span> DATA VISUALIZATION <span class="dotsep">•</span> GIT/GITHUB <span class="dotsep">•</span> FULL-STACK <span class="dotsep">•</span> FAST-NUCES <span class="dotsep">•</span> LAHORE, PAKISTAN <span class="dotsep">•</span></span>
-      <span><b>PYTHON</b> <span class="dotsep">•</span> SQL <span class="dotsep">•</span> MACHINE LEARNING <span class="dotsep">•</span> JAVASCRIPT <span class="dotsep">•</span> OOP <span class="dotsep">•</span> DATA VISUALIZATION <span class="dotsep">•</span> GIT/GITHUB <span class="dotsep">•</span> FULL-STACK <span class="dotsep">•</span> FAST-NUCES <span class="dotsep">•</span> LAHORE, PAKISTAN <span class="dotsep">•</span></span>
+      <span><b>PYTHON</b> <span class="dotsep">•</span> SQL <span class="dotsep">•</span> MACHINE LEARNING <span class="dotsep">•</span> PYTORCH <span class="dotsep">•</span> COMPUTER VISION <span class="dotsep">•</span> JAVASCRIPT <span class="dotsep">•</span> OOP <span class="dotsep">•</span> DATA VISUALIZATION <span class="dotsep">•</span> GIT/GITHUB <span class="dotsep">•</span> FULL-STACK <span class="dotsep">•</span> FAST-NUCES <span class="dotsep">•</span> LAHORE, PAKISTAN <span class="dotsep">•</span></span>
+      <span><b>PYTHON</b> <span class="dotsep">•</span> SQL <span class="dotsep">•</span> MACHINE LEARNING <span class="dotsep">•</span> PYTORCH <span class="dotsep">•</span> COMPUTER VISION <span class="dotsep">•</span> JAVASCRIPT <span class="dotsep">•</span> OOP <span class="dotsep">•</span> DATA VISUALIZATION <span class="dotsep">•</span> GIT/GITHUB <span class="dotsep">•</span> FULL-STACK <span class="dotsep">•</span> FAST-NUCES <span class="dotsep">•</span> LAHORE, PAKISTAN <span class="dotsep">•</span></span>
     </div>
   </div>
 </header>
@@ -478,7 +479,7 @@
           </div>
           <div class="stat-row">
             <div class="stat-chip bracket accent-coral"><b>6 mo</b><span>STARTUP, FULL-STACK</span></div>
-            <div class="stat-chip bracket accent-cyan"><b>5</b><span>PROJECTS SHIPPED</span></div>
+            <div class="stat-chip bracket accent-cyan"><b>10</b><span>PROJECTS SHIPPED</span></div>
             <div class="stat-chip bracket accent-amber"><b>BS</b><span>DATA SCIENCE, FAST-NUCES</span></div>
             <div class="stat-chip bracket accent-violet"><b>PK</b><span>BASED IN LAHORE</span></div>
           </div>
@@ -516,6 +517,12 @@
           <div class="cat accent-cyan"><span class="code">ML</span><h3>Data &amp; ML</h3></div>
           <div class="tagset">
             <span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Machine Learning</span><span class="tag">Statistical Modeling</span>
+          </div>
+        </div>
+        <div class="spec-row">
+          <div class="cat accent-violet"><span class="code">DL</span><h3>Deep Learning &amp; CV</h3></div>
+          <div class="tagset">
+            <span class="tag">PyTorch</span><span class="tag">Torchvision</span><span class="tag">CNNs</span><span class="tag">Transfer Learning</span><span class="tag">TensorBoard / MLOps</span>
           </div>
         </div>
         <div class="spec-row">
@@ -595,9 +602,90 @@
     <div class="wrap">
       <div class="page-head">
         <h2>Projects</h2>
-        <p>A mix of solo builds, team collaboration, and coursework that shaped how I write software.</p>
+        <p>A mix of solo builds, team collaboration, coursework, and a full PyTorch / Computer Vision engineering progression.</p>
       </div>
       <div class="projects-grid">
+
+        <div class="project-card bracket accent-violet">
+          <span class="ghost-num">06</span>
+          <div class="proj-head">
+            <h3>End-to-End Computer Vision Pipeline</h3>
+            <span class="proj-tag">DEEP LEARNING</span>
+          </div>
+          <p class="proj-sub">Custom CNN &amp; Image Augmentation</p>
+          <ul>
+            <li>Built a custom computer vision pipeline in PyTorch to ingest, augment, and classify image datasets from scratch, including inference on unseen real-world images.</li>
+            <li>Built flexible Dataset and DataLoader classes to load and preprocess unstructured image data efficiently via torchvision.transforms.</li>
+            <li>Applied random flipping, rotation, color jittering, and scaling to combat overfitting and improve generalization on small datasets.</li>
+            <li>Designed and trained custom CNNs with convolutional layers, ReLU activations, max-pooling, and linear classifier heads.</li>
+            <li>Developed a custom prediction pipeline to transform and evaluate external images with confidence scores.</li>
+          </ul>
+          <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">Torchvision</span><span class="chip">CNNs</span><span class="chip">PIL / OpenCV</span><span class="chip">Matplotlib</span></div>
+        </div>
+
+        <div class="project-card bracket accent-cyan">
+          <span class="ghost-num">07</span>
+          <div class="proj-head">
+            <h3>Modular PyTorch Deep Learning Framework</h3>
+            <span class="proj-tag">MLOPS / ENGINEERING</span>
+          </div>
+          <p class="proj-sub">Production-grade script refactor</p>
+          <ul>
+            <li>Refactored monolithic notebook code into production-grade, modular Python scripts, establishing scalable deep learning workflow practices.</li>
+            <li>Extracted data loaders, network architectures, training loops, and utility functions into separate modules.</li>
+            <li>Structured code following SOLID principles, enabling reuse across multiple experiments and architectures.</li>
+            <li>Implemented CLI argument parsing to run, configure, and evaluate training jobs directly from the terminal.</li>
+          </ul>
+          <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">Python Scripts</span><span class="chip">Design Patterns</span><span class="chip">OOP</span></div>
+        </div>
+
+        <div class="project-card bracket accent-amber">
+          <span class="ghost-num">08</span>
+          <div class="proj-head">
+            <h3>Transfer Learning for Image Classification</h3>
+            <span class="proj-tag">COMPUTER VISION</span>
+          </div>
+          <p class="proj-sub">Fine-grained classification</p>
+          <ul>
+            <li>Leveraged pre-trained vision models (EfficientNet / ResNet) to reach high accuracy on domain-specific datasets with less data and training time.</li>
+            <li>Froze backbone feature-extractor layers and fine-tuned classifier heads to adapt models to target tasks.</li>
+            <li>Reduced training time and compute usage while outperforming baseline custom CNNs.</li>
+            <li>Evaluated cross-entropy loss, accuracy, and confusion matrices to verify generalization across classes.</li>
+          </ul>
+          <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">Torchvision Models</span><span class="chip">Transfer Learning</span><span class="chip">Feature Extraction</span></div>
+        </div>
+
+        <div class="project-card bracket accent-coral">
+          <span class="ghost-num">09</span>
+          <div class="proj-head">
+            <h3>Experiment Tracking — FoodVision Mini</h3>
+            <span class="proj-tag">MLOPS</span>
+          </div>
+          <p class="proj-sub">Model selection &amp; benchmarking</p>
+          <ul>
+            <li>Implemented systematic experiment tracking to compare architectures, learning rates, and data setups for a food classification task.</li>
+            <li>Integrated TensorBoard-style logging to track loss, accuracy curves, and hyperparameter configurations across runs.</li>
+            <li>Benchmarked performance across backbone architectures and training durations to avoid over-indexing on a single run.</li>
+            <li>Managed model checkpoints to ensure full reproducibility of the best-performing weights.</li>
+          </ul>
+          <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">TensorBoard</span><span class="chip">Hyperparameter Tuning</span><span class="chip">Checkpointing</span></div>
+        </div>
+
+        <div class="project-card bracket accent-violet">
+          <span class="ghost-num">10</span>
+          <div class="proj-head">
+            <h3>Neural Network Foundations &amp; Classification</h3>
+            <span class="proj-tag">DEEP LEARNING FUNDAMENTALS</span>
+          </div>
+          <p class="proj-sub">Built from first principles</p>
+          <ul>
+            <li>Implemented core deep learning algorithms from first principles using PyTorch tensors, autograd, and loss minimization.</li>
+            <li>Used tensor operations, matrix multiplication, device management (CPU/GPU), and automatic differentiation.</li>
+            <li>Built fully connected neural networks with ReLU, Sigmoid, and Softmax activations for non-linear decision boundaries.</li>
+            <li>Wrote explicit forward pass, loss calculation (BCEWithLogitsLoss, CrossEntropyLoss), backprop, and optimizer step (SGD, Adam) workflows from scratch.</li>
+          </ul>
+          <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">NumPy</span><span class="chip">Deep Learning Fundamentals</span><span class="chip">Optimization</span></div>
+        </div>
 
         <div class="project-card bracket accent-coral">
           <span class="ghost-num">01</span>
